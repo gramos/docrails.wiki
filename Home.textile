@@ -1,5 +1,19 @@
-This is a forked repository. Have a look at
-        "lifo's docrails wiki":/lifo/docrails/wikis
-        for more information..
+This is a forked repository. Have a look at "lifo's docrails wiki":/lifo/docrails/wikis for more information..
 
-Spanish: En este repositorio podrán encontrar los avances en la traducción al español de las "Rails Guides". Si quieres apoyarnos en la traducción, basta con descargar el código fuente y preguntarle al administrador (gramos) si alguien más esta trabajando en la guía que deseas traducir.
+h3. In Spanish.
+
+* En este repositorio podrás encontrar los avances en la traducción al español de las "Rails Guides" (docrails/railties/doc/guides/source/es).
+* Si quieres apoyar en la traducción, basta con descargar el código fuente y preguntarle al administrador (gramos), si alguien más esta trabajando en la guía que deseas traducir.
+** Todavía falta muchas guías por traducir, así que cualquier tipo de colaboración es bienvenida!!.
+** No hace falta ser programador para traducir las guías, solo necesitas saber inglés y disponer de algo de tiempo libre.
+
+
+h3. Avance.
+
+asociaciones_lo_basico.txt -- 100%
+depurando_aplicaciones_rails.txt -- 60%
+empezando_con_rails.txt  -- 15% aprox.
+
+h3. Cosas Pendientes.
+
+
