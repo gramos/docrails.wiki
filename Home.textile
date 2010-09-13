@@ -19,3 +19,4 @@ empezando_con_rails.txt  -- 15% aprox.
 h3. Cosas Pendientes.
 
 * Actualizar el repositorio con las nuevas versiones de las Rails Guides.
+* Crear una tarea _rake_ para generar la guía en español.
