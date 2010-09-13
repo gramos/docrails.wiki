@@ -1,3 +1,5 @@
 This is a forked repository. Have a look at
         "lifo's docrails wiki":/lifo/docrails/wikis
         for more information..
+
+Spanish: En este repositorio podrán encontrar los avances en la traducción al español de las "Rails Guides". Si quieres apoyarnos en la traducción, basta con descargar el código fuente y preguntarle al administrador (gramos) si alguien más esta trabajando en la guía que deseas traducir.
