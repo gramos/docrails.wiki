@@ -17,3 +17,5 @@ empezando_con_rails.txt  -- 15% aprox.
 </pre>
 
 h3. Cosas Pendientes.
+
+* Actualizar el repositorio con las nuevas versiones de las Rails Guides.
