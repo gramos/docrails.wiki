@@ -5,7 +5,7 @@ h3. In Spanish.
 * En este repositorio podrás encontrar los avances en la traducción al español de las "Rails Guides" (docrails/railties/doc/guides/source/es).
 * Si quieres apoyar en la traducción, basta con descargar el código fuente y preguntarle al administrador ("gramos":http://github.com/gramos), si alguien más esta trabajando en la guía que deseas traducir.
 ** Todavía falta muchas guías por traducir, así que cualquier tipo de colaboración es bienvenida!!.
-** No hace falta ser programador para traducir las guías, solo necesitas saber inglés, lo básico de Git y GitHub, así como disponer de algo de tiempo libre.
+** No hace falta ser programador para traducir las guías, solo necesitas saber inglés, lo básico de "Git":http://geneura.ugr.es/~jmerelo/tutoriales/git/ y "GitHub":http://github.com/guides/home, así como disponer de algo de tiempo libre.
 
 
 h3. Avance.
