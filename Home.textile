@@ -3,7 +3,7 @@ This is a forked repository. Have a look at "lifo's docrails wiki":/lifo/docrail
 h3. In Spanish.
 
 * En este repositorio podrás encontrar los avances en la traducción al español de las "Rails Guides" (docrails/railties/doc/guides/source/es).
-* Si quieres apoyar en la traducción, basta con descargar el código fuente y preguntarle al administrador (gramos), si alguien más esta trabajando en la guía que deseas traducir.
+* Si quieres apoyar en la traducción, basta con descargar el código fuente y preguntarle al administrador ("gramos":http://github.com/gramos), si alguien más esta trabajando en la guía que deseas traducir.
 ** Todavía falta muchas guías por traducir, así que cualquier tipo de colaboración es bienvenida!!.
 ** No hace falta ser programador para traducir las guías, solo necesitas saber inglés, lo básico de Git y GitHub, así como disponer de algo de tiempo libre.
 
